@@ -15,6 +15,7 @@ KanvaTask no es una lista de tareas mas. Es un **espacio de trabajo visual** don
 - **Subtareas** con checkboxes para desglosar el trabajo
 
 Texto y dibujo conviven en la misma superficie — podes alternar entre modo escribir y modo dibujar con un solo click.
+<img width="1654" height="1073" alt="Captura de pantalla 2026-02-17 164016" src="https://github.com/user-attachments/assets/487f547f-4db5-444c-ba1d-09071d13bf67" />
 
 ## Caracteristicas
 
